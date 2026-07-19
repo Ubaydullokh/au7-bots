@@ -1,0 +1,5 @@
+python-telegram-bot==22.6
+requests
+yt-dlp
+apscheduler
+python-dotenv
